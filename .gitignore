@@ -1,0 +1,12 @@
+data/
+cache/
+output/grid/
+output/colored/
+output/hybrid/
+output/terrain_test/
+output/previous builds/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
